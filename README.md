@@ -1,16 +1,12 @@
-## Hi there 👋
+# Hi there, I'm Prashant
+ 
+Building scalable backends, exploring ML and mastering algorithms through competitive programming
 
-<!--
-**prash08484/prash08484** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Building innovative projects and exploring cutting-edge technologies  
+- Specialist @ CodeForces | Knight @ LeetCode | 3★ @ CodeChef  
+- Always learning 
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=prash08484.prash08484)
+  
+ 
