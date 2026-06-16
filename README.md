@@ -4,7 +4,7 @@ Building scalable backends, GenAI products, exploring ML and mastering algorithm
 
 ## About Me
 - Building innovative projects and exploring cutting-edge technologies  
-- Expert @ CodeForces | Guardian @ LeetCode | 4★ @ CodeChef  @MagneticFlux
+- Expert @ Codeforces | Guardian @ Leetcode | 4★ @ Codechef  @MagneticFlux
 - Always learning 
 
 ![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=prash08484.prash08484)
